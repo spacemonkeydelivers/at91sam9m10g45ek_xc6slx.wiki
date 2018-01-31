@@ -1,4 +1,4 @@
-For this particular board FPGA is connected via StaticMemoryController interface. It consists of:
+For this particular board FPGA is connected via **SMC**(Static Memory Controller) interface. It consists of:
 - cs0, cs1 signals 
 - read strobe
 - write strobe
@@ -8,3 +8,5 @@ For this particular board FPGA is connected via StaticMemoryController interface
 
 Despite the fact original design of at91sam9m10 reserves up to 256Mb per chip-select pin, in this design we have only 25 pins, which is 32Mb.
 Also keep in mind that for 16 bit width of data bus, LSB of the address is going to be zero.
+
+<put a link or picture to the sample of read/write via EBI>
