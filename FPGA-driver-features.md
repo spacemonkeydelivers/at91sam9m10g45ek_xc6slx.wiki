@@ -12,7 +12,7 @@ Steps to program the FPGA from both kernelspace and userspace perspective:
 - Allocate temp buffer for the firmware storage
 - Reset FPGA
 - Upon every FPGA write operation write the passed data as a part of firmware to FPGA
-- When the whole firmware is written change the state of FPGA to the programmed one
+- Finish FPGA programming via ioctl when the whole firmware is uploaded
 
 Steps to set EBI timings from both kernelspace and userspace perspective:
 - Send the EBI timings structure from userspace to kernelspace via ioctl
